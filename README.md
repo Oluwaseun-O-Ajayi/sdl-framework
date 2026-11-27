@@ -260,17 +260,16 @@ If you use this framework in your research, please cite:
 @software{ajayi2026sdlframework,
   author = {Ajayi, Oluwaseun O.},
   title = {SDL Framework},
-  version = {1.0.0},
   year = {2026},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.21652612},
-  url = {https://doi.org/10.5281/zenodo.21652612}
+  doi = {10.5281/zenodo.21652611},
+  url = {https://doi.org/10.5281/zenodo.21652611}
 }
 ```
 
 ### APA Style
 
-Ajayi, O. O. (2026). *SDL Framework* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.21652612
+Ajayi, O. O. (2026). *SDL Framework*. Zenodo. https://doi.org/10.5281/zenodo.21652611
 
 ## Publication
 
